@@ -3,7 +3,7 @@
   "repo": "Resetnak/domain-availability-skill",
   "generator": "openstars/1.0.1",
   "first_collected": "2026-07-31",
-  "last_collected_at": "2026-12-01T20:57:32.785Z",
+  "last_collected_at": "2026-12-03T02:08:13.742Z",
   "daily": [
     {
       "date": "2026-07-31",
@@ -1616,6 +1616,32 @@
       "subscribers": 0,
       "open_issues": 0,
       "size_kb": 8
+    },
+    {
+      "date": "2026-12-02",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 0,
+      "clones_uniques": 0,
+      "stars": null,
+      "forks": null,
+      "watchers": null,
+      "subscribers": null,
+      "open_issues": null,
+      "size_kb": null
+    },
+    {
+      "date": "2026-12-03",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 0,
+      "clones_uniques": 0,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "subscribers": 0,
+      "open_issues": 0,
+      "size_kb": 8
     }
   ],
   "referrers": {
@@ -1967,7 +1993,8 @@
     "2026-11-28": [],
     "2026-11-29": [],
     "2026-11-30": [],
-    "2026-12-01": []
+    "2026-12-01": [],
+    "2026-12-03": []
   },
   "paths": {
     "2026-09-06": [
@@ -2642,6 +2669,14 @@
         "count": 1,
         "uniques": 1
       }
+    ],
+    "2026-12-03": [
+      {
+        "path": "/Resetnak/domain-availability-skill",
+        "title": "Overview",
+        "count": 1,
+        "uniques": 1
+      }
     ]
   },
   "releases": {
@@ -2731,6 +2766,7 @@
     "2026-11-28": [],
     "2026-11-29": [],
     "2026-11-30": [],
-    "2026-12-01": []
+    "2026-12-01": [],
+    "2026-12-03": []
   }
 }

@@ -3,7 +3,7 @@
   "repo": "Resetnak/herdr-logbook",
   "generator": "openstars/1.0.1",
   "first_collected": "2026-07-24",
-  "last_collected_at": "2026-12-03T02:08:13.742Z",
+  "last_collected_at": "2026-12-04T04:11:50.499Z",
   "daily": [
     {
       "date": "2026-07-24",
@@ -1710,10 +1710,10 @@
     },
     {
       "date": "2026-12-02",
-      "views": 0,
-      "views_uniques": 0,
-      "clones": 0,
-      "clones_uniques": 0,
+      "views": 2,
+      "views_uniques": 2,
+      "clones": 21,
+      "clones_uniques": 4,
       "stars": null,
       "forks": null,
       "watchers": null,
@@ -1733,6 +1733,19 @@
       "subscribers": 0,
       "open_issues": 4,
       "size_kb": 7151
+    },
+    {
+      "date": "2026-12-04",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 0,
+      "clones_uniques": 0,
+      "stars": 14,
+      "forks": 3,
+      "watchers": 14,
+      "subscribers": 0,
+      "open_issues": 4,
+      "size_kb": 7158
     }
   ],
   "referrers": {
@@ -3225,6 +3238,23 @@
         "referrer": "Google",
         "count": 6,
         "uniques": 6
+      },
+      {
+        "referrer": "DuckDuckGo",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
+    "2026-12-04": [
+      {
+        "referrer": "Google",
+        "count": 5,
+        "uniques": 5
       },
       {
         "referrer": "DuckDuckGo",
@@ -7776,6 +7806,20 @@
         "count": 1,
         "uniques": 1
       }
+    ],
+    "2026-12-04": [
+      {
+        "path": "/Resetnak/herdr-logbook",
+        "title": "Overview",
+        "count": 27,
+        "uniques": 25
+      },
+      {
+        "path": "/Resetnak/herdr-logbook/blob/main/AGENTS.md",
+        "title": "/blob/main/AGENTS.md",
+        "count": 1,
+        "uniques": 1
+      }
     ]
   },
   "releases": {
@@ -11825,6 +11869,52 @@
       {
         "tag": "v0.0.2",
         "downloads": 17
+      }
+    ],
+    "2026-12-04": [
+      {
+        "tag": "v0.0.13",
+        "downloads": 233
+      },
+      {
+        "tag": "v0.0.12",
+        "downloads": 8
+      },
+      {
+        "tag": "v0.0.11",
+        "downloads": 12
+      },
+      {
+        "tag": "v0.0.9",
+        "downloads": 52
+      },
+      {
+        "tag": "v0.0.8",
+        "downloads": 22
+      },
+      {
+        "tag": "v0.0.7",
+        "downloads": 43
+      },
+      {
+        "tag": "v0.0.6",
+        "downloads": 8
+      },
+      {
+        "tag": "v0.0.5",
+        "downloads": 6
+      },
+      {
+        "tag": "v0.0.4",
+        "downloads": 8
+      },
+      {
+        "tag": "v0.0.3",
+        "downloads": 16
+      },
+      {
+        "tag": "v0.0.2",
+        "downloads": 41
       }
     ]
   }

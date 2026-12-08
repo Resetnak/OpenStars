@@ -3,7 +3,7 @@
   "repo": "Resetnak/cooldeck",
   "generator": "openstars/1.0.1",
   "first_collected": "2026-07-24",
-  "last_collected_at": "2026-12-07T13:15:31.923Z",
+  "last_collected_at": "2026-12-08T14:20:12.915Z",
   "daily": [
     {
       "date": "2026-07-24",
@@ -1775,6 +1775,19 @@
     },
     {
       "date": "2026-12-07",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 42,
+      "clones_uniques": 10,
+      "stars": 28,
+      "forks": 1,
+      "watchers": 28,
+      "subscribers": 0,
+      "open_issues": 3,
+      "size_kb": 20755
+    },
+    {
+      "date": "2026-12-08",
       "views": 0,
       "views_uniques": 0,
       "clones": 0,
@@ -3891,6 +3904,18 @@
       }
     ],
     "2026-12-07": [
+      {
+        "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "referrer": "terminaltrove.com",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
+    "2026-12-08": [
       {
         "referrer": "github.com",
         "count": 1,
@@ -8875,6 +8900,20 @@
         "count": 1,
         "uniques": 1
       }
+    ],
+    "2026-12-08": [
+      {
+        "path": "/Resetnak/cooldeck",
+        "title": "Overview",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/Resetnak/cooldeck/stargazers",
+        "title": "/stargazers",
+        "count": 1,
+        "uniques": 1
+      }
     ]
   },
   "releases": {
@@ -13793,6 +13832,60 @@
       }
     ],
     "2026-12-07": [
+      {
+        "tag": "v0.6.0",
+        "downloads": 62
+      },
+      {
+        "tag": "v0.5.2",
+        "downloads": 24
+      },
+      {
+        "tag": "v0.5.1",
+        "downloads": 13
+      },
+      {
+        "tag": "v0.5.0",
+        "downloads": 24
+      },
+      {
+        "tag": "v0.4.0",
+        "downloads": 18
+      },
+      {
+        "tag": "v0.3.2",
+        "downloads": 13
+      },
+      {
+        "tag": "v0.3.1",
+        "downloads": 13
+      },
+      {
+        "tag": "v0.3.0",
+        "downloads": 12
+      },
+      {
+        "tag": "v0.2.1",
+        "downloads": 17
+      },
+      {
+        "tag": "v0.2.0",
+        "downloads": 15
+      },
+      {
+        "tag": "v0.1.2",
+        "downloads": 17
+      },
+      {
+        "tag": "v0.1.1",
+        "downloads": 9
+      },
+      {
+        "tag": "v0.1.0",
+        "downloads": 19
+      }
+    ],
+    "2026-12-08": [
       {
         "tag": "v0.6.0",
         "downloads": 62

@@ -3,7 +3,7 @@
   "repo": "Resetnak/domain-availability-skill",
   "generator": "openstars/1.0.1",
   "first_collected": "2026-07-31",
-  "last_collected_at": "2026-12-11T19:27:15.934Z",
+  "last_collected_at": "2026-12-12T18:04:20.805Z",
   "daily": [
     {
       "date": "2026-07-31",
@@ -1725,8 +1725,8 @@
       "date": "2026-12-10",
       "views": 0,
       "views_uniques": 0,
-      "clones": 0,
-      "clones_uniques": 0,
+      "clones": 1,
+      "clones_uniques": 1,
       "stars": 0,
       "forks": 0,
       "watchers": 0,
@@ -1736,6 +1736,19 @@
     },
     {
       "date": "2026-12-11",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 3,
+      "clones_uniques": 2,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "subscribers": 0,
+      "open_issues": 0,
+      "size_kb": 8
+    },
+    {
+      "date": "2026-12-12",
       "views": 0,
       "views_uniques": 0,
       "clones": 0,
@@ -2107,6 +2120,13 @@
     "2026-12-09": [],
     "2026-12-10": [],
     "2026-12-11": [
+      {
+        "referrer": "chatgpt.com",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
+    "2026-12-12": [
       {
         "referrer": "chatgpt.com",
         "count": 1,
@@ -2865,6 +2885,20 @@
         "count": 1,
         "uniques": 1
       }
+    ],
+    "2026-12-12": [
+      {
+        "path": "/Resetnak/domain-availability-skill",
+        "title": "Overview",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/domain-availability-skill/blob/main/skills/checking-domain-availability/SKILL.md",
+        "title": "/blob/main/skills/checking-domain-availability/SKILL.md",
+        "count": 1,
+        "uniques": 1
+      }
     ]
   },
   "releases": {
@@ -2963,6 +2997,7 @@
     "2026-12-08": [],
     "2026-12-09": [],
     "2026-12-10": [],
-    "2026-12-11": []
+    "2026-12-11": [],
+    "2026-12-12": []
   }
 }

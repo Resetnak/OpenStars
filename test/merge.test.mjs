@@ -96,3 +96,19 @@ test("parseFile: accepts schema 1, fills missing maps, rejects garbage", () => {
   assert.throws(() => parseFile(JSON.stringify({ schema: 2, daily: [] }), REPO), /schema 1/);
   assert.throws(() => parseFile("{}", REPO), /schema 1/);
 });
+
+test("an empty or shifted answer never zeroes a stored day, and days outside the window are left alone", () => {
+  const stored = merge(
+    emptyFile(REPO),
+    snapshot({ date: "2026-09-06", views: [{ date: "2026-08-24", count: 50, uniques: 9 }, { date: "2026-09-05", count: 7, uniques: 3 }] }),
+    "openstars/1.0.0",
+  );
+  // The next day GitHub answers with no views at all: 08-24 is about to leave the window for good.
+  const empty = merge(stored, snapshot({ date: "2026-09-07" }), "openstars/1.0.0");
+  assert.equal(empty.daily.find((r) => r.date === "2026-08-24").views, 50);
+  assert.equal(empty.daily.find((r) => r.date === "2026-09-05").views, 7);
+  // A day GitHub sends that is not in the run's window (the run crossed midnight) is not written.
+  const shifted = merge(stored, snapshot({ date: "2026-09-06", views: [{ date: "2026-09-07", count: 4, uniques: 1 }] }), "openstars/1.0.0");
+  assert.equal(shifted.daily.find((r) => r.date === "2026-09-07"), undefined);
+  assert.equal(shifted.daily.find((r) => r.date === "2026-08-24").views, 50);
+});

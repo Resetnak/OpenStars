@@ -35,9 +35,19 @@ export async function collect(token, repo, options) {
         let releases = null;
         if (options.releases) {
             try {
-                releases = await ghGet(token, `${base}/releases?per_page=100`);
+                // Every page: a repo with more than 100 releases lost the older ones without a warning.
+                const all = [];
+                for (let page = 1;; page++) {
+                    const batch = await ghGet(token, `${base}/releases?per_page=100&page=${page}`);
+                    all.push(...batch);
+                    if (batch.length < 100)
+                        break;
+                }
+                releases = all;
             }
             catch (err) {
+                // No partial list: a page that failed would save the release counts short.
+                releases = null;
                 options.onWarning?.(describeError(err, repo));
             }
         }

@@ -122,8 +122,17 @@ export async function collect(
     let releases: ApiRelease[] | null = null;
     if (options.releases) {
       try {
-        releases = await ghGet<ApiRelease[]>(token, `${base}/releases?per_page=100`);
+        // Every page: a repo with more than 100 releases lost the older ones without a warning.
+        const all: ApiRelease[] = [];
+        for (let page = 1; ; page++) {
+          const batch = await ghGet<ApiRelease[]>(token, `${base}/releases?per_page=100&page=${page}`);
+          all.push(...batch);
+          if (batch.length < 100) break;
+        }
+        releases = all;
       } catch (err) {
+        // No partial list: a page that failed would save the release counts short.
+        releases = null;
         options.onWarning?.(describeError(err, repo));
       }
     }

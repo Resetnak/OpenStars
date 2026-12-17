@@ -27,7 +27,7 @@ const routes = {
   "/repos/o/r/traffic/popular/referrers": () => [{ referrer: "news.ycombinator.com", count: 9, uniques: 7 }],
   "/repos/o/r/traffic/popular/paths": () => [{ path: "/o/r", title: "o/r: test", count: 10, uniques: 8 }],
   "/repos/o/r": () => ({ stargazers_count: stars, forks_count: 4, watchers_count: stars, subscribers_count: 3, open_issues_count: 1, size: 77 }),
-  "/repos/o/r/releases?per_page=100": () => [{ tag_name: "v1.0.0", draft: false, assets: [{ download_count: 5 }, { download_count: 6 }] }],
+  "/repos/o/r/releases?per_page=100&page=1": () => [{ tag_name: "v1.0.0", draft: false, assets: [{ download_count: 5 }, { download_count: 6 }] }],
 };
 const server = createServer((req, res) => {
   const handler = routes[req.url];

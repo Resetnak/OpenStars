@@ -1,6 +1,6 @@
 {
   "name": "openstars",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "type": "module",
   "description": "GitHub Action that keeps your repository traffic history (views, clones, referrers, stars) beyond GitHub's 14-day limit, in your own repo.",

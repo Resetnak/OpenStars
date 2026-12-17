@@ -97,14 +97,20 @@ export function merge(file: TrafficFile, snapshot: Snapshot, generator: string):
     return existing;
   };
 
-  for (const date of windowDates(snapshot.date)) {
-    Object.assign(row(date), { views: 0, views_uniques: 0, clones: 0, clones_uniques: 0 });
+  // Days GitHub left out of its answer read as zero, but only from the first day it did return:
+  // an empty answer, or a window that shifted past midnight UTC during the run, must not zero
+  // days that are about to leave the window for good. Days outside the window are never touched.
+  const window = new Set(windowDates(snapshot.date));
+  const from = [...snapshot.views, ...snapshot.clones].map((day) => day.date).sort()[0];
+  for (const date of window) {
+    const r = row(date); // every window day has a row; a new one starts at zero
+    if (from && date >= from) Object.assign(r, { views: 0, views_uniques: 0, clones: 0, clones_uniques: 0 });
   }
   for (const day of snapshot.views) {
-    Object.assign(row(day.date), { views: day.count, views_uniques: day.uniques });
+    if (window.has(day.date)) Object.assign(row(day.date), { views: day.count, views_uniques: day.uniques });
   }
   for (const day of snapshot.clones) {
-    Object.assign(row(day.date), { clones: day.count, clones_uniques: day.uniques });
+    if (window.has(day.date)) Object.assign(row(day.date), { clones: day.count, clones_uniques: day.uniques });
   }
   Object.assign(row(snapshot.date), snapshot.meta);
 

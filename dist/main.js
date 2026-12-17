@@ -54,6 +54,7 @@ async function run() {
     let created = false;
     let changed = false;
     let files = [];
+    let writeFailures = [];
     for (let attempt = 1; attempt <= 2; attempt++) {
         const dir = mkdtempSync(join(tmpdir(), "openstars-"));
         rmSync(dir, { recursive: true, force: true }); // git clone wants to create it
@@ -66,7 +67,23 @@ async function run() {
             userEmail: getInput("git_user_email") || "openstars[bot]@users.noreply.github.com",
         };
         created = prepareBranch(gitOptions);
-        files = snapshots.map((snapshot) => writeRepoData(dir, dataPath, snapshot, generator, today, report));
+        // One unreadable traffic.json (a hand edit, a conflict marker) must not stop every repo.
+        files = [];
+        writeFailures = [];
+        for (const snapshot of snapshots) {
+            try {
+                files.push(writeRepoData(dir, dataPath, snapshot, generator, today, report));
+            }
+            catch (err) {
+                const message = `${snapshot.repo}: ${err.message}`;
+                writeFailures.push(message);
+                warning(message);
+            }
+        }
+        if (files.length === 0) {
+            fail(`No repository could be written.\n${writeFailures.join("\n")}`);
+            return;
+        }
         if (report) {
             writeFileSync(join(dir, "README.md"), renderReport(files, today, VERSION));
         }
@@ -84,13 +101,15 @@ async function run() {
             warning(`Push rejected (concurrent run?), retrying once: ${message}`);
         }
     }
-    // 3. Outputs and summary.
-    const first = files[0].file;
+    // 3. Outputs and summary. The outputs describe the first tracked repository, as documented:
+    // empty when that one failed, never another repository's numbers under its name.
+    failures.push(...writeFailures);
+    const first = files.find((f) => f.file.repo === repos[0])?.file;
     const window = new Set(windowDates(today));
-    const inWindow = first.daily.filter((row) => window.has(row.date));
-    setOutput("views_14d", sum(inWindow, "views"));
-    setOutput("clones_14d", sum(inWindow, "clones"));
-    setOutput("stars", latest(first, "stars", today) ?? "");
+    const inWindow = first ? first.daily.filter((row) => window.has(row.date)) : [];
+    setOutput("views_14d", first ? sum(inWindow, "views") : "");
+    setOutput("clones_14d", first ? sum(inWindow, "clones") : "");
+    setOutput("stars", first ? latest(first, "stars", today) ?? "" : "");
     setOutput("data_branch", branch);
     setOutput("changed", changed);
     info(changed ? `Pushed ${branch} (${files.length} repositor${files.length === 1 ? "y" : "ies"}).` : `No changes for ${branch}.`);

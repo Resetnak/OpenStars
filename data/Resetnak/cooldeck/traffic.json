@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "repo": "Resetnak/cooldeck",
-  "generator": "openstars/1.0.1",
+  "generator": "openstars/1.0.2",
   "first_collected": "2026-07-24",
-  "last_collected_at": "2026-12-17T09:44:05.603Z",
+  "last_collected_at": "2026-12-18T09:30:16.317Z",
   "daily": [
     {
       "date": "2026-07-24",
@@ -1894,8 +1894,8 @@
       "date": "2026-12-16",
       "views": 0,
       "views_uniques": 0,
-      "clones": 0,
-      "clones_uniques": 0,
+      "clones": 7,
+      "clones_uniques": 6,
       "stars": 28,
       "forks": 1,
       "watchers": 28,
@@ -1907,14 +1907,27 @@
       "date": "2026-12-17",
       "views": 0,
       "views_uniques": 0,
-      "clones": 0,
-      "clones_uniques": 0,
+      "clones": 136,
+      "clones_uniques": 26,
       "stars": 28,
       "forks": 1,
       "watchers": 28,
       "subscribers": 0,
       "open_issues": 3,
       "size_kb": 20755
+    },
+    {
+      "date": "2026-12-18",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 0,
+      "clones_uniques": 0,
+      "stars": 28,
+      "forks": 1,
+      "watchers": 28,
+      "subscribers": 0,
+      "open_issues": 0,
+      "size_kb": 20790
     }
   ],
   "referrers": {
@@ -4082,7 +4095,8 @@
     "2026-12-14": [],
     "2026-12-15": [],
     "2026-12-16": [],
-    "2026-12-17": []
+    "2026-12-17": [],
+    "2026-12-18": []
   },
   "paths": {
     "2026-09-06": [
@@ -9190,6 +9204,26 @@
       }
     ],
     "2026-12-17": [
+      {
+        "path": "/Resetnak/cooldeck",
+        "title": "Overview",
+        "count": 3,
+        "uniques": 2
+      },
+      {
+        "path": "/Resetnak/cooldeck/blob/main/docs/troubleshooting.md",
+        "title": "/blob/main/docs/troubleshooting.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/cooldeck/releases/tag/v0.3.2",
+        "title": "/releases/tag/v0.3.2",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
+    "2026-12-18": [
       {
         "path": "/Resetnak/cooldeck",
         "title": "Overview",
@@ -14669,6 +14703,68 @@
       {
         "tag": "v0.6.0",
         "downloads": 73
+      },
+      {
+        "tag": "v0.5.2",
+        "downloads": 24
+      },
+      {
+        "tag": "v0.5.1",
+        "downloads": 13
+      },
+      {
+        "tag": "v0.5.0",
+        "downloads": 24
+      },
+      {
+        "tag": "v0.4.0",
+        "downloads": 18
+      },
+      {
+        "tag": "v0.3.2",
+        "downloads": 13
+      },
+      {
+        "tag": "v0.3.1",
+        "downloads": 13
+      },
+      {
+        "tag": "v0.3.0",
+        "downloads": 12
+      },
+      {
+        "tag": "v0.2.1",
+        "downloads": 17
+      },
+      {
+        "tag": "v0.2.0",
+        "downloads": 15
+      },
+      {
+        "tag": "v0.1.2",
+        "downloads": 17
+      },
+      {
+        "tag": "v0.1.1",
+        "downloads": 9
+      },
+      {
+        "tag": "v0.1.0",
+        "downloads": 19
+      }
+    ],
+    "2026-12-18": [
+      {
+        "tag": "v0.6.2",
+        "downloads": 15
+      },
+      {
+        "tag": "v0.6.1",
+        "downloads": 12
+      },
+      {
+        "tag": "v0.6.0",
+        "downloads": 74
       },
       {
         "tag": "v0.5.2",

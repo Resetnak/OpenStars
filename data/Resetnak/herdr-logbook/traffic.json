@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "repo": "Resetnak/herdr-logbook",
-  "generator": "openstars/1.0.1",
+  "generator": "openstars/1.0.2",
   "first_collected": "2026-07-24",
-  "last_collected_at": "2026-12-17T09:44:05.603Z",
+  "last_collected_at": "2026-12-18T09:30:16.317Z",
   "daily": [
     {
       "date": "2026-07-24",
@@ -1892,10 +1892,10 @@
     },
     {
       "date": "2026-12-16",
-      "views": 0,
-      "views_uniques": 0,
-      "clones": 0,
-      "clones_uniques": 0,
+      "views": 3,
+      "views_uniques": 3,
+      "clones": 5,
+      "clones_uniques": 3,
       "stars": 14,
       "forks": 3,
       "watchers": 14,
@@ -1915,6 +1915,19 @@
       "subscribers": 0,
       "open_issues": 4,
       "size_kb": 7167
+    },
+    {
+      "date": "2026-12-18",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 0,
+      "clones_uniques": 0,
+      "stars": 14,
+      "forks": 3,
+      "watchers": 14,
+      "subscribers": 0,
+      "open_issues": 0,
+      "size_kb": 7274
     }
   ],
   "referrers": {
@@ -3603,6 +3616,18 @@
       },
       {
         "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
+    "2026-12-18": [
+      {
+        "referrer": "Google",
+        "count": 4,
+        "uniques": 3
+      },
+      {
+        "referrer": "DuckDuckGo",
         "count": 1,
         "uniques": 1
       }
@@ -8738,6 +8763,68 @@
         "count": 1,
         "uniques": 1
       }
+    ],
+    "2026-12-18": [
+      {
+        "path": "/Resetnak/herdr-logbook",
+        "title": "Overview",
+        "count": 14,
+        "uniques": 11
+      },
+      {
+        "path": "/Resetnak/herdr-logbook/actions/workflows/ci.yml",
+        "title": "/actions/workflows/ci.yml",
+        "count": 5,
+        "uniques": 5
+      },
+      {
+        "path": "/Resetnak/herdr-logbook/releases/tag/v0.0.13",
+        "title": "/releases/tag/v0.0.13",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/Resetnak/herdr-logbook/blob/main/docs/herdr-compatibility.md).",
+        "title": "/blob/main/docs/herdr-compatibility.md).",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/Resetnak/herdr-logbook/commit/e46906a50513cd5d643863e81bf729ac05be0a66",
+        "title": "/commit/e46906a50513cd5d643863e81bf729ac05be0a66",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/herdr-logbook/commits/main",
+        "title": "/commits/main",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/herdr-logbook/blob/main/assets/demo.gif",
+        "title": "/blob/main/assets/demo.gif",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/herdr-logbook/blob/main/docs/herdr-compatibility.md",
+        "title": "/blob/main/docs/herdr-compatibility.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/herdr-logbook/pull/30",
+        "title": "/pull/30",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/herdr-logbook/tree/main/cmd/herdr-logbook",
+        "title": "/tree/main/cmd/herdr-logbook",
+        "count": 1,
+        "uniques": 1
+      }
     ]
   },
   "releases": {
@@ -13431,6 +13518,60 @@
       {
         "tag": "v0.0.2",
         "downloads": 43
+      }
+    ],
+    "2026-12-18": [
+      {
+        "tag": "v0.0.15",
+        "downloads": 9
+      },
+      {
+        "tag": "v0.0.14",
+        "downloads": 9
+      },
+      {
+        "tag": "v0.0.13",
+        "downloads": 263
+      },
+      {
+        "tag": "v0.0.12",
+        "downloads": 21
+      },
+      {
+        "tag": "v0.0.11",
+        "downloads": 23
+      },
+      {
+        "tag": "v0.0.9",
+        "downloads": 59
+      },
+      {
+        "tag": "v0.0.8",
+        "downloads": 29
+      },
+      {
+        "tag": "v0.0.7",
+        "downloads": 51
+      },
+      {
+        "tag": "v0.0.6",
+        "downloads": 15
+      },
+      {
+        "tag": "v0.0.5",
+        "downloads": 13
+      },
+      {
+        "tag": "v0.0.4",
+        "downloads": 15
+      },
+      {
+        "tag": "v0.0.3",
+        "downloads": 29
+      },
+      {
+        "tag": "v0.0.2",
+        "downloads": 50
       }
     ]
   }

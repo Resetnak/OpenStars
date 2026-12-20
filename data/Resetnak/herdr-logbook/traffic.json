@@ -3,7 +3,7 @@
   "repo": "Resetnak/herdr-logbook",
   "generator": "openstars/1.0.2",
   "first_collected": "2026-07-24",
-  "last_collected_at": "2026-12-19T09:08:23.417Z",
+  "last_collected_at": "2026-12-20T09:17:25.761Z",
   "daily": [
     {
       "date": "2026-07-24",
@@ -1941,6 +1941,19 @@
       "subscribers": 0,
       "open_issues": 0,
       "size_kb": 7274
+    },
+    {
+      "date": "2026-12-20",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 0,
+      "clones_uniques": 0,
+      "stars": 14,
+      "forks": 3,
+      "watchers": 14,
+      "subscribers": 0,
+      "open_issues": 0,
+      "size_kb": 7274
     }
   ],
   "referrers": {
@@ -3646,6 +3659,18 @@
       }
     ],
     "2026-12-19": [
+      {
+        "referrer": "Google",
+        "count": 4,
+        "uniques": 3
+      },
+      {
+        "referrer": "DuckDuckGo",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
+    "2026-12-20": [
       {
         "referrer": "Google",
         "count": 4,
@@ -8888,6 +8913,44 @@
         "count": 1,
         "uniques": 1
       }
+    ],
+    "2026-12-20": [
+      {
+        "path": "/Resetnak/herdr-logbook",
+        "title": "Overview",
+        "count": 9,
+        "uniques": 7
+      },
+      {
+        "path": "/Resetnak/herdr-logbook/commit/e46906a50513cd5d643863e81bf729ac05be0a66",
+        "title": "/commit/e46906a50513cd5d643863e81bf729ac05be0a66",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/herdr-logbook/commits/main",
+        "title": "/commits/main",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/herdr-logbook/blob/main/assets/demo.gif",
+        "title": "/blob/main/assets/demo.gif",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/herdr-logbook/blob/main/docs/herdr-compatibility.md",
+        "title": "/blob/main/docs/herdr-compatibility.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/herdr-logbook/tree/main/cmd/herdr-logbook",
+        "title": "/tree/main/cmd/herdr-logbook",
+        "count": 1,
+        "uniques": 1
+      }
     ]
   },
   "releases": {
@@ -13649,6 +13712,60 @@
       {
         "tag": "v0.0.13",
         "downloads": 263
+      },
+      {
+        "tag": "v0.0.12",
+        "downloads": 21
+      },
+      {
+        "tag": "v0.0.11",
+        "downloads": 23
+      },
+      {
+        "tag": "v0.0.9",
+        "downloads": 59
+      },
+      {
+        "tag": "v0.0.8",
+        "downloads": 29
+      },
+      {
+        "tag": "v0.0.7",
+        "downloads": 52
+      },
+      {
+        "tag": "v0.0.6",
+        "downloads": 15
+      },
+      {
+        "tag": "v0.0.5",
+        "downloads": 13
+      },
+      {
+        "tag": "v0.0.4",
+        "downloads": 15
+      },
+      {
+        "tag": "v0.0.3",
+        "downloads": 29
+      },
+      {
+        "tag": "v0.0.2",
+        "downloads": 50
+      }
+    ],
+    "2026-12-20": [
+      {
+        "tag": "v0.0.15",
+        "downloads": 9
+      },
+      {
+        "tag": "v0.0.14",
+        "downloads": 9
+      },
+      {
+        "tag": "v0.0.13",
+        "downloads": 264
       },
       {
         "tag": "v0.0.12",

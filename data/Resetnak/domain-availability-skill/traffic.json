@@ -3,7 +3,7 @@
   "repo": "Resetnak/domain-availability-skill",
   "generator": "openstars/1.0.2",
   "first_collected": "2026-07-31",
-  "last_collected_at": "2026-12-23T09:54:23.211Z",
+  "last_collected_at": "2026-12-24T10:15:37.920Z",
   "daily": [
     {
       "date": "2026-07-31",
@@ -1894,6 +1894,19 @@
       "date": "2026-12-23",
       "views": 0,
       "views_uniques": 0,
+      "clones": 5,
+      "clones_uniques": 4,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "subscribers": 0,
+      "open_issues": 0,
+      "size_kb": 8
+    },
+    {
+      "date": "2026-12-24",
+      "views": 0,
+      "views_uniques": 0,
       "clones": 0,
       "clones_uniques": 0,
       "stars": 0,
@@ -2351,6 +2364,13 @@
         "referrer": "chatgpt.com",
         "count": 2,
         "uniques": 2
+      }
+    ],
+    "2026-12-24": [
+      {
+        "referrer": "chatgpt.com",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
@@ -3273,6 +3293,14 @@
         "count": 1,
         "uniques": 1
       }
+    ],
+    "2026-12-24": [
+      {
+        "path": "/Resetnak/domain-availability-skill",
+        "title": "Overview",
+        "count": 2,
+        "uniques": 2
+      }
     ]
   },
   "releases": {
@@ -3383,6 +3411,7 @@
     "2026-12-20": [],
     "2026-12-21": [],
     "2026-12-22": [],
-    "2026-12-23": []
+    "2026-12-23": [],
+    "2026-12-24": []
   }
 }

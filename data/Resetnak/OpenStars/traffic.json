@@ -3,7 +3,7 @@
   "repo": "Resetnak/OpenStars",
   "generator": "openstars/1.0.2",
   "first_collected": "2026-09-06",
-  "last_collected_at": "2026-12-25T10:25:23.773Z",
+  "last_collected_at": "2026-12-26T09:52:47.930Z",
   "daily": [
     {
       "date": "2026-08-24",
@@ -1608,6 +1608,19 @@
       "date": "2026-12-25",
       "views": 0,
       "views_uniques": 0,
+      "clones": 14,
+      "clones_uniques": 8,
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "subscribers": 0,
+      "open_issues": 0,
+      "size_kb": 1071
+    },
+    {
+      "date": "2026-12-26",
+      "views": 0,
+      "views_uniques": 0,
       "clones": 0,
       "clones_uniques": 0,
       "stars": 1,
@@ -1615,7 +1628,7 @@
       "watchers": 1,
       "subscribers": 0,
       "open_issues": 0,
-      "size_kb": 1071
+      "size_kb": 1100
     }
   ],
   "referrers": {
@@ -2036,7 +2049,8 @@
     "2026-12-22": [],
     "2026-12-23": [],
     "2026-12-24": [],
-    "2026-12-25": []
+    "2026-12-25": [],
+    "2026-12-26": []
   },
   "paths": {
     "2026-09-06": [],
@@ -3207,7 +3221,8 @@
     "2026-12-22": [],
     "2026-12-23": [],
     "2026-12-24": [],
-    "2026-12-25": []
+    "2026-12-25": [],
+    "2026-12-26": []
   },
   "releases": {
     "2026-09-06": [
@@ -4321,6 +4336,20 @@
       }
     ],
     "2026-12-25": [
+      {
+        "tag": "v1.0.2",
+        "downloads": 0
+      },
+      {
+        "tag": "v1.0.1",
+        "downloads": 0
+      },
+      {
+        "tag": "v1.0.0",
+        "downloads": 0
+      }
+    ],
+    "2026-12-26": [
       {
         "tag": "v1.0.2",
         "downloads": 0

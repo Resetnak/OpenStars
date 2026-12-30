@@ -3,7 +3,7 @@
   "repo": "Resetnak/cooldeck",
   "generator": "openstars/1.0.2",
   "first_collected": "2026-07-24",
-  "last_collected_at": "2026-12-29T10:53:43.481Z",
+  "last_collected_at": "2026-12-30T10:40:18.650Z",
   "daily": [
     {
       "date": "2026-07-24",
@@ -2048,6 +2048,19 @@
     },
     {
       "date": "2026-12-28",
+      "views": 8,
+      "views_uniques": 2,
+      "clones": 23,
+      "clones_uniques": 7,
+      "stars": 28,
+      "forks": 2,
+      "watchers": 28,
+      "subscribers": 0,
+      "open_issues": 2,
+      "size_kb": 20803
+    },
+    {
+      "date": "2026-12-29",
       "views": 0,
       "views_uniques": 0,
       "clones": 0,
@@ -2060,7 +2073,7 @@
       "size_kb": 20803
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "views": 0,
       "views_uniques": 0,
       "clones": 0,
@@ -4370,6 +4383,23 @@
         "referrer": "github.com",
         "count": 4,
         "uniques": 2
+      }
+    ],
+    "2026-12-30": [
+      {
+        "referrer": "github.com",
+        "count": 5,
+        "uniques": 2
+      },
+      {
+        "referrer": "terminaltrove.com",
+        "count": 5,
+        "uniques": 2
+      },
+      {
+        "referrer": "DuckDuckGo",
+        "count": 2,
+        "uniques": 1
       }
     ]
   },
@@ -10196,6 +10226,68 @@
       {
         "path": "/Resetnak/cooldeck/blob/main/docs/decisions/0007-fleet-tail-concurrency.md",
         "title": "/blob/main/docs/decisions/0007-fleet-tail-concurrency.md",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
+    "2026-12-30": [
+      {
+        "path": "/Resetnak/cooldeck",
+        "title": "Overview",
+        "count": 23,
+        "uniques": 6
+      },
+      {
+        "path": "/Resetnak/cooldeck/pulls",
+        "title": "/pulls",
+        "count": 3,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/cooldeck/releases/tag/v0.3.2",
+        "title": "/releases/tag/v0.3.2",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/Resetnak/cooldeck/releases/tag/v0.6.1",
+        "title": "/releases/tag/v0.6.1",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/Resetnak/cooldeck/releases/tag/v0.6.2",
+        "title": "/releases/tag/v0.6.2",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/Resetnak/cooldeck/blob/main/docs/configuration.md",
+        "title": "/blob/main/docs/configuration.md",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/cooldeck/commits/main",
+        "title": "/commits/main",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/cooldeck/releases",
+        "title": "/releases",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/cooldeck/blob/main/CODE_OF_CONDUCT.md",
+        "title": "/blob/main/CODE_OF_CONDUCT.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/cooldeck/blob/main/Makefile",
+        "title": "/blob/main/Makefile",
         "count": 1,
         "uniques": 1
       }
@@ -16404,6 +16496,68 @@
       {
         "tag": "v0.6.0",
         "downloads": 75
+      },
+      {
+        "tag": "v0.5.2",
+        "downloads": 24
+      },
+      {
+        "tag": "v0.5.1",
+        "downloads": 13
+      },
+      {
+        "tag": "v0.5.0",
+        "downloads": 24
+      },
+      {
+        "tag": "v0.4.0",
+        "downloads": 18
+      },
+      {
+        "tag": "v0.3.2",
+        "downloads": 13
+      },
+      {
+        "tag": "v0.3.1",
+        "downloads": 13
+      },
+      {
+        "tag": "v0.3.0",
+        "downloads": 12
+      },
+      {
+        "tag": "v0.2.1",
+        "downloads": 17
+      },
+      {
+        "tag": "v0.2.0",
+        "downloads": 15
+      },
+      {
+        "tag": "v0.1.2",
+        "downloads": 17
+      },
+      {
+        "tag": "v0.1.1",
+        "downloads": 9
+      },
+      {
+        "tag": "v0.1.0",
+        "downloads": 19
+      }
+    ],
+    "2026-12-30": [
+      {
+        "tag": "v0.6.2",
+        "downloads": 64
+      },
+      {
+        "tag": "v0.6.1",
+        "downloads": 12
+      },
+      {
+        "tag": "v0.6.0",
+        "downloads": 76
       },
       {
         "tag": "v0.5.2",

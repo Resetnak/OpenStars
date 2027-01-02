@@ -3,7 +3,7 @@
   "repo": "Resetnak/cooldeck",
   "generator": "openstars/1.0.2",
   "first_collected": "2026-07-24",
-  "last_collected_at": "2027-01-01T10:58:50.151Z",
+  "last_collected_at": "2027-01-02T10:17:00.355Z",
   "daily": [
     {
       "date": "2026-07-24",
@@ -2100,6 +2100,19 @@
     },
     {
       "date": "2027-01-01",
+      "views": 3,
+      "views_uniques": 3,
+      "clones": 5,
+      "clones_uniques": 4,
+      "stars": 28,
+      "forks": 2,
+      "watchers": 28,
+      "subscribers": 0,
+      "open_issues": 2,
+      "size_kb": 20803
+    },
+    {
+      "date": "2027-01-02",
       "views": 0,
       "views_uniques": 0,
       "clones": 0,
@@ -4454,6 +4467,23 @@
       {
         "referrer": "github.com",
         "count": 5,
+        "uniques": 2
+      },
+      {
+        "referrer": "DuckDuckGo",
+        "count": 2,
+        "uniques": 1
+      }
+    ],
+    "2027-01-02": [
+      {
+        "referrer": "terminaltrove.com",
+        "count": 8,
+        "uniques": 3
+      },
+      {
+        "referrer": "github.com",
+        "count": 4,
         "uniques": 2
       },
       {
@@ -10472,6 +10502,68 @@
       {
         "path": "/Resetnak/cooldeck/blob/main/assets/tail.gif",
         "title": "/blob/main/assets/tail.gif",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
+    "2027-01-02": [
+      {
+        "path": "/Resetnak/cooldeck",
+        "title": "Overview",
+        "count": 25,
+        "uniques": 8
+      },
+      {
+        "path": "/Resetnak/cooldeck/pulls",
+        "title": "/pulls",
+        "count": 4,
+        "uniques": 2
+      },
+      {
+        "path": "/Resetnak/cooldeck/commits/main",
+        "title": "/commits/main",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/cooldeck/releases",
+        "title": "/releases",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/cooldeck/blob/main/CODE_OF_CONDUCT.md",
+        "title": "/blob/main/CODE_OF_CONDUCT.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/cooldeck/blob/main/Makefile",
+        "title": "/blob/main/Makefile",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/cooldeck/commit/8a2930f1fcdb21569bdaaf2e098b1969715793f3",
+        "title": "/commit/8a2930f1fcdb21569bdaaf2e098b1969715793f3",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/cooldeck/discussions",
+        "title": "/discussions",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/cooldeck/discussions/categories/general",
+        "title": "/discussions/categories/general",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/Resetnak/cooldeck/discussions/categories/ideas",
+        "title": "/discussions/categories/ideas",
         "count": 1,
         "uniques": 1
       }
@@ -16855,6 +16947,68 @@
       }
     ],
     "2027-01-01": [
+      {
+        "tag": "v0.6.2",
+        "downloads": 67
+      },
+      {
+        "tag": "v0.6.1",
+        "downloads": 12
+      },
+      {
+        "tag": "v0.6.0",
+        "downloads": 76
+      },
+      {
+        "tag": "v0.5.2",
+        "downloads": 24
+      },
+      {
+        "tag": "v0.5.1",
+        "downloads": 13
+      },
+      {
+        "tag": "v0.5.0",
+        "downloads": 24
+      },
+      {
+        "tag": "v0.4.0",
+        "downloads": 18
+      },
+      {
+        "tag": "v0.3.2",
+        "downloads": 13
+      },
+      {
+        "tag": "v0.3.1",
+        "downloads": 13
+      },
+      {
+        "tag": "v0.3.0",
+        "downloads": 12
+      },
+      {
+        "tag": "v0.2.1",
+        "downloads": 17
+      },
+      {
+        "tag": "v0.2.0",
+        "downloads": 15
+      },
+      {
+        "tag": "v0.1.2",
+        "downloads": 17
+      },
+      {
+        "tag": "v0.1.1",
+        "downloads": 9
+      },
+      {
+        "tag": "v0.1.0",
+        "downloads": 19
+      }
+    ],
+    "2027-01-02": [
       {
         "tag": "v0.6.2",
         "downloads": 67
